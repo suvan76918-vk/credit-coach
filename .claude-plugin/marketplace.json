@@ -1,0 +1,12 @@
+{
+  "name": "credit-coach-plugins",
+  "description": "Credit Coach: start ideas with the right model and see what you used Claude for",
+  "owner": { "name": "thesuvanbro" },
+  "plugins": [
+    {
+      "name": "credit-coach",
+      "source": "./plugins/credit-coach",
+      "description": "Type an idea, get the first step and the best-value model, then see what used your limits"
+    }
+  ]
+}
